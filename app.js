@@ -20,7 +20,7 @@ backgroundMusic.volume = 0.25;
 
 sceneImage.onerror = () => {
   sceneImage.onerror = null;
-  sceneImage.src = "assets/img/cover.png";
+  sceneImage.src = "assets/scenes/slide-01.svg";
 };
 
 let story;
@@ -110,7 +110,7 @@ function setScene(background, titleText, slideId) {
     sceneImage.onerror = null;
     sceneImage.src = background;
   };
-  sceneImage.src = `assets/img/Slide_${slideId}.png`;
+  sceneImage.src = `assets/img/Slide_${slideId}.webp`;
 }
 
 function createChoice(choice, index) {
@@ -286,21 +286,13 @@ backgroundMusic.addEventListener("error", () => {
   musicButton.setAttribute("aria-label", "La música de fondo no está disponible");
 });
 
-document.addEventListener("click", (event) => {
-  if (event.target !== musicButton && !musicButton.contains(event.target) && backgroundMusic.paused) {
-    startBackgroundMusic();
-  }
-});
-
 document.addEventListener("fullscreenchange", () => {
   fullscreenButton.classList.toggle("is-active", Boolean(document.fullscreenElement));
 });
-document.addEventListener("load", toggleMusic);
 
 document.addEventListener("keydown", (event) => {
   if (event.altKey || event.ctrlKey || event.metaKey) return;
   if (!coverPanel.hidden) return;
-  if (backgroundMusic.paused) startBackgroundMusic();
 
   if (event.key === "Escape" || event.key === "ArrowLeft") {
     if (history.length) {

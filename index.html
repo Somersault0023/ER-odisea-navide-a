@@ -30,13 +30,13 @@
           <span class="chapter-name" id="act-label">Cargando historia</span>
         </div>
         <div class="hud-actions">
-          <button class="hud-button" id="restart-button" type="button" title="Volver a la portada (R)" hidden>
+          <button class="hud-button" id="restart-button" type="button" title="Volver a la portada (R)" aria-label="Volver a la portada" hidden>
             <span aria-hidden="true">↻</span><span class="button-label">Reiniciar</span>
           </button>
           <button class="hud-button music-button" id="music-button" type="button" title="Activar música de fondo" aria-label="Activar música de fondo" aria-pressed="false">
             <span aria-hidden="true">♫</span><span class="button-label">Música</span>
           </button>
-          <button class="hud-button fullscreen-button" id="fullscreen-button" type="button" title="Pantalla completa (F)">
+          <button class="hud-button fullscreen-button" id="fullscreen-button" type="button" title="Pantalla completa (F)" aria-label="Pantalla completa">
             <span aria-hidden="true">⛶</span><span class="button-label">Pantalla completa</span>
           </button>
         </div>
@@ -74,7 +74,7 @@
 
       <div class="load-error" id="load-error" role="alert" hidden></div>
       <div class="corner-note" aria-hidden="true">PALABRAS EN VUELO <span>◆</span> 19:30</div>
-      <audio id="background-music" src="assets/The%20lord%27s%20quest.mp3" autoplay loop preload="auto"></audio>
+      <audio id="background-music" src="assets/The%20lord%27s%20quest.mp3" loop preload="none"></audio>
     </main>
   </body>
 </html>
