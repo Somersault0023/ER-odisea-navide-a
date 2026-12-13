@@ -20,7 +20,7 @@ backgroundMusic.volume = 0.25;
 
 sceneImage.onerror = () => {
   sceneImage.onerror = null;
-  sceneImage.src = "assets/scenes/slide-01.svg";
+  sceneImage.src = "assets/img/cover.png";
 };
 
 let story;
