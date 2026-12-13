@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 03: Cinco minutitos</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#f2d9bd"/><stop offset="1" stop-color="#d5aa86"/></linearGradient>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#263b4d"/><stop offset="1" stop-color="#687b83"/></linearGradient>
+  </defs>
+  <path fill="url(#wall)" d="M0 0h1200v560H0z"/>
+  <path fill="#8f1013" d="M0 0h1200v29H0zM0 520h1200v40H0z"/>
+  <path fill="#c6a889" d="M0 393h1200v127H0z"/>
+  <path fill="#f3e7d3" d="M84 67h340v254H84z"/>
+  <path fill="url(#night)" d="M104 85h300v219H104z"/>
+  <path stroke="#e4d7c6" stroke-width="12" d="M254 88v216M105 196h298"/>
+  <circle cx="345" cy="127" r="20" fill="#efcf8e"/>
+  <path fill="#c6d6d5" d="M111 273q53-41 95 0 53-36 104 0 48-40 88 0v31H111z"/>
+  <path fill="#8f1013" d="M550 340h430v145H550z"/>
+  <path fill="#a82926" d="M515 371q0-44 51-44h405q48 0 48 44v113H515z"/>
+  <path fill="#d9b795" d="M545 387h391v72H545z"/>
+  <path fill="#47614c" d="m1000 367 82-135 83 135h-40l57 88h-199l57-88z"/>
+  <path fill="#c59b57" d="m1082 207 12 27h-24z"/>
+  <circle cx="1067" cy="296" r="8" fill="#d9b962"/><circle cx="1109" cy="323" r="8" fill="#b84032"/>
+  <circle cx="1052" cy="367" r="8" fill="#ead49c"/><circle cx="1127" cy="398" r="8" fill="#d9b962"/>
+  <path fill="#654b3f" d="M1069 455h27v45h-27z"/>
+  <path fill="#e2c8a9" d="M661 491h223v16H661z"/>
+  <path fill="#f1dfbf" d="M718 455h108v34H718z"/>
+  <path fill="#8f1013" d="M755 422h36v34h-36z"/>
+  <circle cx="316" cy="63" r="3" fill="#fff6e2"/><circle cx="487" cy="84" r="3" fill="#fff6e2"/>
+  <circle cx="889" cy="72" r="3" fill="#fff6e2"/><circle cx="980" cy="93" r="3" fill="#fff6e2"/>
+</svg>

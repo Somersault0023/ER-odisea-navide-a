@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Calle de Rivas en Navidad</title>
+  <desc id="desc">Una calle urbana al anochecer, con guirnaldas, nieve y fachadas cálidas.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#293b50"/><stop offset="1" stop-color="#879196"/></linearGradient>
+    <linearGradient id="road" x2="0" y2="1"><stop stop-color="#52575a"/><stop offset="1" stop-color="#292e32"/></linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v560H0z"/>
+  <path fill="#a68b73" d="M0 154h337v250H0zM853 128h347v276H853z"/>
+  <path fill="#d8c6a9" d="M35 192h49v70H35zM119 192h49v70h-49zM204 192h49v70h-49zM35 291h49v70H35zM119 291h49v70h-49zM204 291h49v70h-49z"/>
+  <path fill="#4a6257" d="M912 166h47v70h-47zM1000 166h47v70h-47zM1086 166h47v70h-47zM912 271h47v70h-47zM1000 271h47v70h-47zM1086 271h47v70h-47z"/>
+  <path fill="#8f1013" d="M294 247h43v157h-43zM853 234h49v170h-49z"/>
+  <path fill="url(#road)" d="M0 404h1200v156H0z"/>
+  <path fill="#d4c7b1" d="M0 388h1200v22H0z"/>
+  <path stroke="#d6b469" stroke-width="5" d="M80 76q105 85 211 0t211 0 211 0 211 0 211 0"/>
+  <g fill="#f6d695">
+    <circle cx="112" cy="99" r="8"/><circle cx="218" cy="112" r="8"/><circle cx="323" cy="91" r="8"/>
+    <circle cx="429" cy="77" r="8"/><circle cx="535" cy="91" r="8"/><circle cx="641" cy="102" r="8"/>
+    <circle cx="746" cy="87" r="8"/><circle cx="852" cy="76" r="8"/><circle cx="958" cy="90" r="8"/>
+    <circle cx="1064" cy="105" r="8"/>
+  </g>
+  <path fill="#f4ead8" d="M56 433h173v28H56zM321 477h110v18H321zM740 446h168v24H740zM985 490h154v20H985z"/>
+  <path fill="#334d41" d="m518 401 44-72 44 72h-20l36 60h-120l36-60z"/>
+  <path fill="#c59b57" d="m562 313 8 16h-16z"/>
+  <path fill="#744c3a" d="M556 461h14v31h-14z"/>
+  <circle cx="564" cy="376" r="5" fill="#e3bc76"/><circle cx="547" cy="406" r="5" fill="#b63a2e"/>
+  <circle cx="92" cy="51" r="2" fill="#fff"/><circle cx="466" cy="136" r="3" fill="#fff"/>
+  <circle cx="704" cy="35" r="2" fill="#fff"/><circle cx="1121" cy="72" r="3" fill="#fff"/>
+</svg>

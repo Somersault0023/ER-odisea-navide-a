@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 39: A la vista del destino</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="center-sky" x2="0" y2="1"><stop stop-color="#293b4e"/><stop offset="1" stop-color="#7c8984"/></linearGradient></defs>
+  <path fill="url(#center-sky)" d="M0 0h1200v560H0z"/>
+  <path fill="#c6b89e" d="M0 424h1200v136H0z"/>
+  <path fill="#d9c7a9" d="M222 144h757v280H222z"/>
+  <path fill="#9b8a72" d="M222 144h757v29H222z"/>
+  <path fill="#eee2ca" d="M261 185h673v239H261z"/>
+  <path fill="#8f1013" d="M459 240h284v184H459z"/>
+  <path fill="#263e3a" d="M482 263h111v161H482zM609 263h111v161H609z"/>
+  <path fill="#f3d9a1" d="M494 279h87v112h-87zM621 279h87v112h-87z"/>
+  <path fill="#6d241e" d="M587 330h22v94h-22z"/>
+  <circle cx="602" cy="373" r="4" fill="#d4ad61"/>
+  <path fill="#354d3f" d="m90 424 73-135 74 135h-38l49 67H78l48-67zM944 424l68-124 69 124h-34l45 64h-159l45-64z"/>
+  <path fill="#c59b57" d="m163 267 10 22h-20zM1012 279l9 21h-18z"/>
+  <path stroke="#c59b57" stroke-width="5" d="M278 85q104 63 208 0t208 0 208 0 208 0"/>
+  <g fill="#f4d694"><circle cx="314" cy="99" r="8"/><circle cx="417" cy="105" r="8"/><circle cx="520" cy="92" r="8"/><circle cx="623" cy="83" r="8"/><circle cx="726" cy="88" r="8"/><circle cx="829" cy="99" r="8"/><circle cx="932" cy="100" r="8"/></g>
+  <path fill="#8f1013" d="M497 194h209v35H497z"/>
+  <path fill="#fbf4e7" d="M522 201h159v20H522z"/>
+  <path fill="#c59b57" d="M538 207h127v6H538z"/>
+  <path fill="#fff8e8" d="M47 462h1105v11H47z"/>
+  <circle cx="112" cy="81" r="3" fill="#fff"/><circle cx="1095" cy="130" r="3" fill="#fff"/>
+</svg>

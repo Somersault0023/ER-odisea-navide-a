@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 35: El solo de tuba</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="bus-sky" x2="0" y2="1"><stop stop-color="#26394c"/><stop offset="1" stop-color="#899391"/></linearGradient></defs>
+  <path fill="url(#bus-sky)" d="M0 0h1200v560H0z"/>
+  <path fill="#e1d5c0" d="M0 380h1200v180H0z"/>
+  <path fill="#9d8064" d="M40 190h188v190H40zM1007 157h193v223h-193z"/>
+  <path fill="#4e6258" d="M65 220h54v68H65zM146 220h54v68h-54zM1036 191h53v70h-53zM1118 191h53v70h-53z"/>
+  <path stroke="#d3b36e" stroke-width="5" d="M84 80q95 66 190 0t190 0 190 0 190 0 190 0"/>
+  <g fill="#f5d99e"><circle cx="115" cy="98" r="8"/><circle cx="212" cy="93" r="8"/><circle cx="309" cy="77" r="8"/><circle cx="406" cy="65" r="8"/><circle cx="503" cy="71" r="8"/><circle cx="600" cy="83" r="8"/><circle cx="697" cy="93" r="8"/><circle cx="794" cy="88" r="8"/><circle cx="891" cy="74" r="8"/><circle cx="988" cy="69" r="8"/></g>
+  <path fill="#8f1013" d="M250 248q0-54 57-54h559q68 0 68 65v178q0 26-28 26H285q-35 0-35-32z"/>
+  <path fill="#dfd5c3" d="M291 224h190v92H291zM500 224h191v92H500zM711 224h172v92H711z"/>
+  <path fill="#3c4849" d="M493 220h7v104h-7zM702 220h7v104h-7z"/>
+  <path fill="#5a2523" d="M283 332h604v91H283z"/>
+  <path fill="#c59b57" d="M834 337h34v23h-34z"/>
+  <circle cx="360" cy="451" r="39" fill="#292b2e"/><circle cx="360" cy="451" r="17" fill="#d0c2aa"/>
+  <circle cx="794" cy="451" r="39" fill="#292b2e"/><circle cx="794" cy="451" r="17" fill="#d0c2aa"/>
+  <path fill="#f5eee1" d="M47 292h119v9H47zM58 301h9v93h-9zM147 301h9v93h-9zM45 391h119v12H45z"/>
+  <path fill="#273c35" d="M85 270h43v21H85z"/>
+  <circle cx="70" cy="116" r="3" fill="#fff"/><circle cx="987" cy="120" r="3" fill="#fff"/><circle cx="1095" cy="69" r="2" fill="#fff"/>
+</svg>

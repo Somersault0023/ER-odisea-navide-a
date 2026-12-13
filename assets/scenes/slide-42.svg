@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 42: La biblioteca equivocada</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="library-wall" x2="0" y2="1"><stop stop-color="#e6d9c2"/><stop offset="1" stop-color="#bba083"/></linearGradient></defs>
+  <path fill="url(#library-wall)" d="M0 0h1200v560H0z"/>
+  <path fill="#8f1013" d="M0 0h1200v24H0zM0 529h1200v31H0z"/>
+  <path fill="#73583f" d="M76 84h360v393H76zM764 84h360v393H764z"/>
+  <path fill="#c7ab84" d="M91 96h330v15H91zM91 216h330v15H91zM91 336h330v15H91zM91 456h330v15H91z"/>
+  <path fill="#47614f" d="M108 119h27v91h-27zM143 128h32v82h-32zM183 115h25v95h-25zM217 130h34v80h-34zM263 120h25v90h-25zM298 133h31v77h-31zM338 118h34v92h-34zM382 127h25v83h-25z"/>
+  <path fill="#9d322a" d="M104 239h34v91h-34zM147 247h26v83h-26zM181 235h34v95h-34zM223 250h30v80h-30zM263 240h31v90h-31zM303 247h26v83h-26zM340 234h28v96h-28zM377 244h32v86h-32z"/>
+  <path fill="#c59b57" d="M106 358h27v88h-27zM143 365h34v81h-34zM184 355h27v91h-27zM222 370h33v76h-33zM265 356h26v90h-26zM301 366h35v80h-35zM344 357h29v89h-29zM381 368h28v78h-28z"/>
+  <path fill="#47614f" d="M794 119h30v91h-30zM833 128h28v82h-28zM870 116h34v94h-34zM913 131h28v79h-28zM949 119h31v91h-31zM989 125h28v85h-28zM1026 116h34v94h-34zM1068 130h34v80h-34z"/>
+  <path fill="#9d322a" d="M794 239h28v91h-28zM831 247h34v83h-34zM875 235h27v95h-27zM912 250h34v80h-34zM954 238h26v92h-26zM990 248h34v82h-34zM1033 235h29v95h-29zM1072 246h31v84h-31z"/>
+  <path fill="#c59b57" d="M793 358h31v88h-31zM833 365h26v81h-26zM869 354h34v92h-34zM913 369h29v77h-29zM951 356h34v90h-34zM994 366h27v80h-27zM1031 355h34v91h-34zM1073 367h30v79h-30z"/>
+  <path fill="#dfceb0" d="M468 115h264v331H468z"/>
+  <path fill="#526759" d="M488 138h224v290H488z"/>
+  <path fill="#e6d9c2" d="M508 158h184v250H508z"/>
+  <path fill="#8f1013" d="M583 226h33v202h-33z"/>
+  <circle cx="609" cy="327" r="4" fill="#c59b57"/>
+  <path fill="#73583f" d="M0 477h1200v52H0z"/>
+  <path fill="#f1dcae" d="M523 82h154v30H523z"/>
+  <path fill="#c59b57" d="M594 46h13v36h-13z"/>
+  <circle cx="600" cy="45" r="20" fill="#f1d491"/>
+</svg>

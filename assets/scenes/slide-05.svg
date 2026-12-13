@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 05: El árbol de los problemas</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="hall" x2="0" y2="1"><stop stop-color="#e7d5b9"/><stop offset="1" stop-color="#b99776"/></linearGradient></defs>
+  <path fill="url(#hall)" d="M0 0h1200v560H0z"/>
+  <path fill="#8f1013" d="M0 0h1200v26H0zM0 525h1200v35H0z"/>
+  <path fill="#84664e" d="M0 412h1200v113H0z"/>
+  <path fill="#f3e5cd" d="M112 70h343v343H112z"/>
+  <path fill="#53645b" d="M141 98h285v315H141z"/>
+  <path fill="#d9ccb5" d="M158 116h119v280H158zM288 116h119v280H288z"/>
+  <path fill="#5a5148" d="M274 116h14v280h-14z"/>
+  <circle cx="257" cy="259" r="5" fill="#c59b57"/><circle cx="300" cy="259" r="5" fill="#c59b57"/>
+  <path fill="#9d2424" d="m655 405 112-198 111 198h-54l76 89H633l77-89z"/>
+  <path fill="#c59b57" d="m766 173 14 34h-29z"/>
+  <circle cx="720" cy="313" r="10" fill="#f0d58c"/><circle cx="810" cy="333" r="10" fill="#435a49"/>
+  <circle cx="752" cy="372" r="10" fill="#f0d58c"/><circle cx="830" cy="392" r="10" fill="#e3bc76"/>
+  <path fill="#654b3f" d="M747 486h39v39h-39z"/>
+  <path fill="#d7bb96" d="M919 305h178v12H919zM919 356h178v12H919zM919 407h178v12H919z"/>
+  <path fill="#8f1013" d="M951 272h115v33H951z"/>
+  <path fill="#eee2cf" d="M963 279h92v18h-92z"/>
+  <path fill="#8f1013" d="M965 285h8v8h-8zM979 285h8v8h-8zM993 285h8v8h-8zM1007 285h8v8h-8z"/>
+  <path fill="#d1bea5" d="m503 476 43-116 43 116h-27l28 49h-88l28-49z"/>
+  <path fill="#75604c" d="M537 525h18v20h-18z"/>
+  <circle cx="527" cy="410" r="5" fill="#c59b57"/><circle cx="559" cy="447" r="5" fill="#8f1013"/>
+</svg>

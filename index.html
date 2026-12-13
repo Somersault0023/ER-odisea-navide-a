@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#11181a">
+    <meta name="description" content="Una aventura navideña interactiva por las calles de Rivas.">
+    <title>Una odisea navideña · Escritores en Rivas</title>
+    <link rel="icon" href="assets/logo-escritores-en-rivas.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="story-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="game-screen" id="game-screen">
+      <img class="scene-image" id="scene-image" src="assets/img/cover.png" alt="">
+      <div class="scene-shade" aria-hidden="true"></div>
+      <div class="snow-layer" aria-hidden="true"></div>
+
+      <header class="game-hud">
+        <div class="brand">
+          <img src="assets/logo-escritores-en-rivas.png" alt="">
+          <span>
+            <strong>ESCRITORES EN RIVAS</strong>
+            <small>Una aventura navideña</small>
+          </span>
+        </div>
+        <div class="chapter-display" id="chapter-display" hidden>
+          <span class="chapter-kicker">CAPÍTULO</span>
+          <span class="chapter-name" id="act-label">Cargando historia</span>
+        </div>
+        <div class="hud-actions">
+          <button class="hud-button" id="restart-button" type="button" title="Volver a la portada (R)" hidden>
+            <span aria-hidden="true">↻</span><span class="button-label">Reiniciar</span>
+          </button>
+          <button class="hud-button music-button" id="music-button" type="button" title="Activar música de fondo" aria-label="Activar música de fondo" aria-pressed="false">
+            <span aria-hidden="true">♫</span><span class="button-label">Música</span>
+          </button>
+          <button class="hud-button fullscreen-button" id="fullscreen-button" type="button" title="Pantalla completa (F)">
+            <span aria-hidden="true">⛶</span><span class="button-label">Pantalla completa</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="cover-panel" id="cover-panel" aria-labelledby="cover-title">
+        <p class="cover-kicker">UNA AVENTURA NAVIDEÑA INTERACTIVA</p>
+        <h1 id="cover-title">Una odisea<br>NAVIDEÑA</h1>
+        <p class="cover-description">
+          Ayuda a Juan a llegar a tiempo a Palabras en Vuelo. Cada decisión puede cambiar el rumbo de la historia.
+        </p>
+        <button class="start-button" id="start-button" type="button">
+          <span>Comenzar</span><span aria-hidden="true">→</span>
+        </button>
+      </section>
+
+      <section class="story-card" id="adventure" aria-live="polite" aria-busy="true" hidden>
+        <div class="story-meta">
+          <span class="scene-index" id="scene-index">ESCENA 01 / 46</span>
+          <span class="story-mark" aria-hidden="true">✦</span>
+          <span class="setting-note">RIVAS · INVIERNO DEL 2026</span>
+        </div>
+        <h1 id="node-title">Cargando la historia…</h1>
+        <div class="story-copy" id="story-copy"></div>
+        <div class="choice-list" id="choice-list"></div>
+        <footer class="card-footer">
+          <button class="card-link back-button" id="back-button" type="button" disabled>
+            <span aria-hidden="true">←</span> Anterior
+          </button>
+          <span class="keyboard-hint" id="keyboard-hint">ELIGE <kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></span>
+          <span class="control-spacer"></span>
+          <span class="game-caption">Una decisión cambia la escena</span>
+        </footer>
+      </section>
+
+      <div class="load-error" id="load-error" role="alert" hidden></div>
+      <div class="corner-note" aria-hidden="true">PALABRAS EN VUELO <span>◆</span> 19:30</div>
+      <audio id="background-music" src="assets/The%20lord%27s%20quest.mp3" autoplay loop preload="auto"></audio>
+    </main>
+  </body>
+</html>

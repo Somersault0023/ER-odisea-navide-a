@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 26: La ruta secreta de los elfos</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="market-sky" x2="0" y2="1"><stop stop-color="#273b50"/><stop offset="1" stop-color="#73817e"/></linearGradient></defs>
+  <path fill="url(#market-sky)" d="M0 0h1200v560H0z"/>
+  <path fill="#d8c8ab" d="M0 395h1200v165H0z"/>
+  <path fill="#8f1013" d="M0 0h1200v18H0z"/>
+  <path stroke="#cba764" stroke-width="5" d="M80 76q103 84 206 0t206 0 206 0 206 0 206 0"/>
+  <g fill="#f8d99a"><circle cx="112" cy="93" r="9"/><circle cx="216" cy="106" r="9"/><circle cx="319" cy="91" r="9"/><circle cx="422" cy="77" r="9"/><circle cx="525" cy="77" r="9"/><circle cx="628" cy="91" r="9"/><circle cx="731" cy="101" r="9"/><circle cx="834" cy="93" r="9"/><circle cx="937" cy="79" r="9"/><circle cx="1040" cy="77" r="9"/></g>
+  <path fill="#6a5140" d="M72 282h302v164H72zM448 251h304v195H448zM825 286h303v160H825z"/>
+  <path fill="#9b6b47" d="M54 280 222 173l169 107zM427 250l173-116 173 116zM804 284l173-111 172 111z"/>
+  <path fill="#e0cba9" d="M94 315h258v19H94zM471 291h258v20H471zM849 321h255v19H849z"/>
+  <path fill="#d2a361" d="M119 343h46v59h-46zM185 343h46v59h-46zM251 343h46v59h-46z"/>
+  <path fill="#b34536" d="M504 324h54v74h-54zM581 324h54v74h-54zM658 324h53v74h-53z"/>
+  <path fill="#d9c7a6" d="M872 352h57v53h-57zM951 352h57v53h-57zM1030 352h57v53h-57z"/>
+  <g fill="#283f36">
+    <path d="M347 397h49v-45l-25-37-24 37z"/><path d="M759 397h49v-45l-25-37-24 37z"/>
+  </g>
+  <g fill="#c59b57"><circle cx="371" cy="337" r="6"/><circle cx="783" cy="337" r="6"/><circle cx="371" cy="367" r="6"/><circle cx="783" cy="367" r="6"/></g>
+  <path fill="#38714d" d="M559 444v-91l41-42 41 42v91z"/>
+  <path fill="#eccd86" d="M590 377h20v24h-20z"/>
+  <path fill="#e9dcc3" d="M572 329h57v17h-57z"/>
+  <path fill="#c59b57" d="m600 308 13 22h-26z"/>
+  <path fill="#f4ead7" d="M0 439h1200v19H0z"/>
+</svg>

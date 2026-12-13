@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 16: El atasco navideño</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="traffic-sky" x2="0" y2="1"><stop stop-color="#293d4d"/><stop offset="1" stop-color="#8a8980"/></linearGradient></defs>
+  <path fill="url(#traffic-sky)" d="M0 0h1200v560H0z"/>
+  <path fill="#b69a7c" d="M0 206h259v170H0zM941 180h259v196H941z"/>
+  <path fill="#42584e" d="M35 235h50v58H35zM116 235h50v58h-50zM982 210h50v63h-50zM1063 210h50v63h-50z"/>
+  <path stroke="#d7b56e" stroke-width="5" d="M103 94q114 68 228 0t228 0 228 0 228 0"/>
+  <g fill="#f4d28e"><circle cx="143" cy="112" r="8"/><circle cx="258" cy="107" r="8"/><circle cx="372" cy="91" r="8"/><circle cx="486" cy="81" r="8"/><circle cx="600" cy="87" r="8"/><circle cx="714" cy="99" r="8"/><circle cx="828" cy="102" r="8"/><circle cx="942" cy="90" r="8"/></g>
+  <path fill="#41474a" d="M0 371h1200v189H0z"/>
+  <path fill="#d3c6b2" d="M0 357h1200v20H0z"/>
+  <path fill="#b7a98f" d="M37 447h113v18H37zM1062 486h101v18h-101z"/>
+  <path fill="#52665a" d="M70 385h278v117H70z"/>
+  <path fill="#c83b2e" d="M88 402h238v72H88z"/>
+  <path fill="#d9c8a9" d="M121 390h75v37h-75zM211 390h78v37h-78z"/>
+  <circle cx="131" cy="493" r="28" fill="#25292b"/><circle cx="293" cy="493" r="28" fill="#25292b"/>
+  <path fill="#485d4f" d="M403 413h302v106H403z"/>
+  <path fill="#8f1013" d="M421 430h266v65H421z"/>
+  <path fill="#dacbb4" d="M453 418h73v35h-73zM543 418h106v35H543z"/>
+  <circle cx="463" cy="520" r="27" fill="#25292b"/><circle cx="651" cy="520" r="27" fill="#25292b"/>
+  <path fill="#ddc8a4" d="M850 340q56-81 111 0l-17 42H866z"/>
+  <circle cx="905" cy="280" r="47" fill="#bc402e"/>
+  <path fill="#ead6ad" d="M866 276q38-45 78 0v23h-78zM875 320h60v22h-60z"/>
+  <path fill="#8f1013" d="M854 258q50-59 101-3l-5 15h-96z"/>
+  <circle cx="888" cy="285" r="4" fill="#27211c"/><circle cx="923" cy="285" r="4" fill="#27211c"/>
+  <path stroke="#ecd48f" stroke-width="7" stroke-linecap="round" d="m857 246-19-24m117 23 23-22"/>
+  <path fill="#eadbbd" d="M24 175h5v74h-5zM1168 172h5v74h-5z"/>
+  <circle cx="26" cy="160" r="22" fill="#f0d696"/><circle cx="1170" cy="157" r="22" fill="#f0d696"/>
+</svg>

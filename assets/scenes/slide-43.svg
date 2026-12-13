@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Escena 43: El último pasillo</title>
+  <desc id="desc">Fondo ilustrado reemplazable para esta escena de la aventura navideña.</desc>
+  <defs><linearGradient id="hall-wall" x2="0" y2="1"><stop stop-color="#e7d8bd"/><stop offset="1" stop-color="#a88d70"/></linearGradient></defs>
+  <path fill="url(#hall-wall)" d="M0 0h1200v560H0z"/>
+  <path fill="#6e1115" d="M0 0h1200v115H0zM0 0h118v395H0zM1082 0h118v395h-118z"/>
+  <path fill="#e7d5b5" d="M118 103h964v292H118z"/>
+  <path fill="#8f1013" d="M251 156h698v205H251z"/>
+  <path fill="#b94535" d="M276 179h648v155H276z"/>
+  <path fill="#552f29" d="M218 362h764v36H218z"/>
+  <path fill="#49382f" d="M579 261h44v116h-44z"/>
+  <path fill="#d4b87b" d="M559 240h84v28h-84z"/>
+  <path fill="#49382f" d="M600 377h14v60h-14zM564 437h88v13h-88z"/>
+  <path fill="#c59b57" d="M600 200v39M582 215h36"/>
+  <circle cx="600" cy="193" r="22" fill="#f1d491"/>
+  <path fill="#7d664f" d="M0 398h1200v162H0z"/>
+  <g fill="#3c4f43">
+    <path d="M113 483q0-35 35-35t35 35v44h-70z"/><path d="M226 475q0-35 35-35t35 35v52h-70z"/>
+    <path d="M346 486q0-35 35-35t35 35v41h-70z"/><path d="M459 477q0-35 35-35t35 35v50h-70z"/>
+    <path d="M631 479q0-35 35-35t35 35v48h-70z"/><path d="M751 485q0-35 35-35t35 35v42h-70z"/>
+    <path d="M866 476q0-35 35-35t35 35v51h-70z"/><path d="M984 485q0-35 35-35t35 35v42h-70z"/>
+  </g>
+  <g fill="#d2bb99">
+    <path d="M96 525h106v17H96zM211 525h106v17H211zM331 525h106v17H331zM444 525h106v17H444z"/>
+    <path d="M616 525h106v17H616zM736 525h106v17H736zM851 525h106v17H851zM969 525h106v17H969z"/>
+  </g>
+  <path fill="#f1d491" d="M181 123h10v45h-10zM1007 123h10v45h-10z"/>
+  <circle cx="186" cy="119" r="15" fill="#f1d491"/><circle cx="1012" cy="119" r="15" fill="#f1d491"/>
+</svg>
