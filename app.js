@@ -15,6 +15,11 @@ const backButton = document.querySelector("#back-button");
 const restartButton = document.querySelector("#restart-button");
 const fullscreenButton = document.querySelector("#fullscreen-button");
 const musicButton = document.querySelector("#music-button");
+const wooclapToggle = document.querySelector("#wooclap-toggle");
+const wooclapWindow = document.querySelector("#wooclap-window");
+const windowDragHandle = document.querySelector("#window-drag-handle");
+const windowCloseButton = document.querySelector("#window-close");
+const windowResizer = document.querySelector("#window-resizer");
 const backgroundMusic = document.querySelector("#background-music");
 backgroundMusic.volume = 0.25;
 
@@ -266,6 +271,90 @@ function toggleMusic() {
   else { backgroundMusic.pause(); }
 }
 
+const WINDOW_MARGIN = 8;
+const WINDOW_MIN_WIDTH = 500;
+const WINDOW_MIN_HEIGHT = 355;
+
+function toggleWooclapWindow() {
+  const isHidden = wooclapWindow.hidden;
+  wooclapWindow.hidden = !isHidden;
+  wooclapToggle.setAttribute("aria-pressed", String(isHidden));
+  wooclapToggle.classList.toggle("is-active", isHidden);
+}
+
+wooclapToggle.addEventListener("click", toggleWooclapWindow);
+windowCloseButton.addEventListener("click", toggleWooclapWindow);
+
+// Arrastre de la ventana desde la barra de título
+windowDragHandle.addEventListener("pointerdown", (event) => {
+  if (event.target.closest(".window-close")) return;
+  event.preventDefault();
+
+  const rect = wooclapWindow.getBoundingClientRect();
+  const offsetX = event.clientX - rect.left;
+  const offsetY = event.clientY - rect.top;
+  windowDragHandle.classList.add("is-dragging");
+  windowDragHandle.setPointerCapture(event.pointerId);
+
+  const onPointerMove = (moveEvent) => {
+    // Se permite salir un poco por la izquierda para no perder la barra de título
+    const minX = WINDOW_MARGIN - rect.width + 80;
+    const minY = WINDOW_MARGIN;
+    const maxX = window.innerWidth - WINDOW_MARGIN - 80;
+    const maxY = window.innerHeight - WINDOW_MARGIN - 36;
+    const x = Math.min(Math.max(moveEvent.clientX - offsetX, minX), maxX);
+    const y = Math.min(Math.max(moveEvent.clientY - offsetY, minY), maxY);
+    wooclapWindow.style.left = `${Math.round(x)}px`;
+    wooclapWindow.style.top = `${Math.round(y)}px`;
+    wooclapWindow.style.right = "auto";
+    wooclapWindow.style.bottom = "auto";
+  };
+  const onPointerUp = () => {
+    windowDragHandle.classList.remove("is-dragging");
+    windowDragHandle.removeEventListener("pointermove", onPointerMove);
+    windowDragHandle.removeEventListener("pointerup", onPointerUp);
+    windowDragHandle.removeEventListener("pointercancel", onPointerUp);
+  };
+
+  windowDragHandle.addEventListener("pointermove", onPointerMove);
+  windowDragHandle.addEventListener("pointerup", onPointerUp);
+  windowDragHandle.addEventListener("pointercancel", onPointerUp);
+});
+
+// Redimensionado desde la esquina inferior derecha
+windowResizer.addEventListener("pointerdown", (event) => {
+  event.preventDefault();
+  windowResizer.setPointerCapture(event.pointerId);
+  windowResizer.classList.add("is-resizing");
+
+  const rect = wooclapWindow.getBoundingClientRect();
+  const startX = event.clientX;
+  const startY = event.clientY;
+
+  const onPointerMove = (moveEvent) => {
+    const width = Math.min(
+      Math.max(rect.width + moveEvent.clientX - startX, WINDOW_MIN_WIDTH),
+      window.innerWidth - rect.left - WINDOW_MARGIN
+    );
+    const height = Math.min(
+      Math.max(rect.height + moveEvent.clientY - startY, WINDOW_MIN_HEIGHT),
+      window.innerHeight - rect.top - WINDOW_MARGIN
+    );
+    wooclapWindow.style.width = `${Math.round(width)}px`;
+    wooclapWindow.style.height = `${Math.round(height)}px`;
+  };
+  const onPointerUp = () => {
+    windowResizer.classList.remove("is-resizing");
+    windowResizer.removeEventListener("pointermove", onPointerMove);
+    windowResizer.removeEventListener("pointerup", onPointerUp);
+    windowResizer.removeEventListener("pointercancel", onPointerUp);
+  };
+
+  windowResizer.addEventListener("pointermove", onPointerMove);
+  windowResizer.addEventListener("pointerup", onPointerUp);
+  windowResizer.addEventListener("pointercancel", onPointerUp);
+});
+
 function showError(error) {
   coverPanel.hidden = true;
   adventure.hidden = true;
@@ -316,6 +405,10 @@ document.addEventListener("keydown", (event) => {
   }
   if (event.key.toLowerCase() === "f") {
     toggleFullscreen();
+    return;
+  }
+  if (event.key.toLowerCase() === "w") {
+    toggleWooclapWindow();
     return;
   }
 

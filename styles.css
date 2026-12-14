@@ -273,6 +273,102 @@ button:focus-visible {
   background: rgb(42 42 35 / 78%);
 }
 
+.wooclap-window {
+  position: fixed;
+  z-index: 20;
+  top: 110px;
+  right: 24px;
+  display: flex;
+  flex-direction: column;
+  width: 640px;
+  max-width: calc(100vw - 16px);
+  height: 480px;
+  max-height: calc(100vh - 16px);
+  border: 1px solid rgb(239 197 121 / 36%);
+  border-radius: 10px;
+  background: rgb(12 17 18 / 92%);
+  box-shadow: 0 24px 80px rgb(0 0 0 / 55%);
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+
+.window-titlebar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 10px 8px 14px;
+  border-bottom: 1px solid rgb(239 197 121 / 24%);
+  background: linear-gradient(180deg, rgb(25 31 30 / 95%), rgb(15 19 20 / 90%));
+  cursor: grab;
+  font-family: var(--font-ui);
+  user-select: none;
+  touch-action: none;
+}
+
+.window-titlebar.is-dragging {
+  cursor: grabbing;
+}
+
+.window-title {
+  color: var(--gold);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.window-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 1px solid rgb(255 243 218 / 24%);
+  border-radius: 5px;
+  color: var(--paper);
+  background: rgb(15 19 20 / 38%);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.window-close:hover {
+  border-color: rgb(239 197 121 / 68%);
+  background: rgb(42 42 35 / 78%);
+}
+
+.window-body {
+  flex: 1;
+  min-height: 0;
+}
+
+.window-body iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.window-resizer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 18px;
+  height: 18px;
+  cursor: nwse-resize;
+  background:
+    linear-gradient(135deg, transparent 50%, rgb(239 197 121 / 55%) 50%, rgb(239 197 121 / 55%) 60%, transparent 60%, transparent 70%, rgb(239 197 121 / 55%) 70%, rgb(239 197 121 / 55%) 80%, transparent 80%);
+  touch-action: none;
+}
+
+.window-resizer:hover,
+.window-resizer.is-resizing {
+  background:
+    linear-gradient(135deg, transparent 50%, rgb(255 218 145 / 85%) 50%, rgb(255 218 145 / 85%) 60%, transparent 60%, transparent 70%, rgb(255 218 145 / 85%) 70%, rgb(255 218 145 / 85%) 80%, transparent 80%);
+}
+
 .story-card {
   position: absolute;
   z-index: 2;

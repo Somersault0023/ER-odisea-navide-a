@@ -39,6 +39,9 @@
           <button class="hud-button fullscreen-button" id="fullscreen-button" type="button" title="Pantalla completa (F)" aria-label="Pantalla completa">
             <span aria-hidden="true">⛶</span><span class="button-label">Pantalla completa</span>
           </button>
+          <button class="hud-button wooclap-button" id="wooclap-toggle" type="button" title="Mostrar u ocultar el panel de Wooclap (W)" aria-label="Mostrar u ocultar el panel de Wooclap" aria-pressed="false" aria-controls="wooclap-window">
+            <span aria-hidden="true">▤</span><span class="button-label">Wooclap</span>
+          </button>
         </div>
       </header>
 
@@ -76,5 +79,16 @@
       <div class="corner-note" aria-hidden="true">PALABRAS EN VUELO <span>◆</span> 19:30</div>
       <audio id="background-music" src="assets/The%20lord%27s%20quest.mp3" autoplay loop preload="auto"></audio>
     </main>
+
+    <section class="wooclap-window" id="wooclap-window" aria-label="Panel de Wooclap" hidden>
+      <header class="window-titlebar" id="window-drag-handle">
+        <span class="window-title" aria-hidden="true">✦ Wooclap</span>
+        <button class="window-close" id="window-close" type="button" aria-label="Cerrar el panel de Wooclap" title="Cerrar (W)">✕</button>
+      </header>
+      <div class="window-body">
+        <iframe allowfullscreen frameborder="0" width="100%" height="100%" mozallowfullscreen src="https://app.wooclap.com/events/FQKXRQD/questions/6b1fcd2295bca550d9aa9eba"></iframe>
+      </div>
+      <div class="window-resizer" id="window-resizer" role="separator" aria-orientation="diagonal" aria-label="Ajustar el tamaño del panel"></div>
+    </section>
   </body>
 </html>
